@@ -1,4 +1,4 @@
-#! /usr/bin/env python3
+#! /usr/bin/env python
 
 import sys
 import subprocess
@@ -10,6 +10,6 @@ if __name__ == "__main__":
         port = []
 
     try:
-        subprocess.run(["python3", "-m", "http.server", "--directory", ".."] + port)
+        subprocess.run(["python", "-m", "http.server", "--directory", ".."] + port)
     except KeyboardInterrupt:
         pass
