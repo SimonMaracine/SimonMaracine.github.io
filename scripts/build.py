@@ -3,8 +3,9 @@
 import sys
 import json
 
-import make_html
+sys.dont_write_bytecode = True
 
+from detail import make_html
 
 def stringify_month(month: int) -> str:
     match month:
